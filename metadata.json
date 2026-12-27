@@ -1,0 +1,6 @@
+{
+  "name": "Breltz Ad Actions",
+  "description": "Return-aware daily ad action queue for Breltz — checks creative claims against approved product specs, separates open return windows from kept sales, tracks order match coverage, and logs every approved change with reversal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
